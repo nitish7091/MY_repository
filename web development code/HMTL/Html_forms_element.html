@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Element of Html</title>
+</head>
+<body>
+    <!-- for grouping of element use("fieldset") tag and give name of group use ("legend") tag -->
+    <fieldset>
+        <legend><h3>Group of Html form Elements</h3> </legend>
+     <!-- for make login Id any button use ("<form></form>") tag -->
+     <!-- form:-> It is a type of structure which sole purpose is to collect data from user input -->
+    <form>
+        <!-- Lable:-> For showing the work of form and button use ("<lable></lable>") tag -->
+        <label for="Email Id">Enter Email Id: </label>
+        <!-- Input:-> For making boxes of login or email id use ("<input>") tag -->
+  <!-- Note:-> make sure the "Id" of Input tag and the "for" of label tag is same  -->
+        <!-- For give marking(caption) in  login boxes or any other forms boxes use ("placeholder") in input tag      -->
+ 
+        <!-- use different type for different purpose in input tag EX:-> "text" for login Id/email id,
+         "Radio" for select gender like forms, "checkbox" for choose language like forms, And "date" for calender
+         "file" for file uploading box, "image" foe making a button in a image form, "passord" for password box  -->
+        <input type="text" Id="Email Id" placeholder="Enter email Id here">
+        <br/>
+        <br/>
+        <label for="Password"> Enter Password:</label>
+        <input type="password" Id="Password" placeholder="Enter Password here">
+        <br/>
+        <br/>
+        <P>select your gender</P>
+        <label for="gender" >male</label>
+        <input type="radio" id="gender">
+        <label for="gender" >female</label>
+        <input type="radio" id="gender">
+        <br/>
+        <br/>
+        <label for="date of birth">Enter Date of Birth</label>
+        <input type="date" id="date of birth">
+        <br/>
+        <br/>
+        <label for="file1">Upload Birth Certificate: </label>
+        <input type="file" name="file1" id="file1">
+        <p>Choose language</p>
+        <label for="choosing language">Hindi</label>
+         <input type="checkbox" Id="choosing language">
+        <br/>
+        <label for="choosing language">English</label>
+        <input type="checkbox" Id="choosing language">
+        <br/>
+        <br/>
+        <!-- for make to give option for selecting which you want use ("select & option") tag -->
+        <label for="breakfast">Choose your Dishes: </label> 
+        <select name="dishes" id="breakfast" placeholder="Dishes">
+            <option value="maigii">maigii</option>
+            <option value="kurkure">kurkure</option>
+            <option value="chips">chips</option>
+            <option value="biscuit">biscuit</option>
+         </select>
+         <br/>
+         <br/>
+         <!-- for take inputs of multiple line text use ("textarea") tag -->
+          <label for="multiple line">Tell somthing about your self:  </label>
+          <br/>
+          <textarea name="textarea1" id="multiple line" cols="30" rows="5" placeholder="Enter here..."></textarea>
+         <br/>
+         <br/>
+
+        <!-- For creating button use "Input" tag as well as "button" tag -->
+        <input type="Submit" Id="submit">
+         <button>Submit</button>
+    </form>
+    </fieldset>
+</body>
+</html>

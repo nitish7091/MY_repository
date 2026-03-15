@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nitish's Portfolio</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<body>
+   <!-- we use container tag in the project for seperate code  -->
+
+     <header> <!-- container tag -->
+       <h2> Nitish Kumar</h2> 
+       <p> Pursuing B-tech CSE, A Pasinate Software Developer</p>
+    </header>
+
+    <nav>  <!-- container tag -->
+<ul>
+    <li><a href="#education">My Education</a></li>
+    <li><a href="#projects">My Projects</a></li>
+    <li><a href="#Certification">My Certification</a></li>
+    <li><a href="#contact-me">Contact Me</a></li>
+    <li><a href="#admin-login">Admin Login</a></li>
+</ul>
+    </nav>
+
+<!-- Main code -->
+
+<main><!-- container tag -->
+
+<section class="blocks" id="education">
+  <h2 id="education2">Education</h2> 
+  
+  <div class="block-item">
+    <h3>Pursuing B-tech, CSE</h3>
+    <p>Manav Rachna International Institute of Research And Studious</p>
+  </div>
+
+  <div class="block-item">
+    <h3>12th </h3>
+    <p>Ram Lakhan Singh Yadav College Gaya</p>
+  </div>
+
+  
+  <div class="block-item">
+    <h3>10th </h3>
+    <p>Oxbridge International School Wazirganj Gaya</p>
+  </div>
+
+</section>
+
+<section class="blocks" id="projects">
+    <h2>Projects</h2>
+</section>
+
+<section  class="blocks" id="Certification">
+    <h2>Certification</h2>
+</section>
+
+<section class="blocks" id="contact-me">
+
+ <form id="contact-form">
+    <h2>Contact Me</h2>
+
+    <Div>
+        <label>Name:-  </label>
+        <input type="text" placeholder=" Enter Name.. ">
+    </Div>
+
+      <Div>
+        <label>Email:-  </label>
+        <input type="email" placeholder="Enter Email..">
+    </Div>
+
+      <Div>
+        <label>Message:-  </label>
+       <textarea placeholder="Enter Message.."></textarea>
+    </Div>
+
+    <button type="submit">Send</button>
+    
+</form>
+
+</section>
+
+<section class="blocks" id="admin-login"> 
+    <h2>Admin Login</h2>
+
+    <form id="admin-form">  
+       
+    <div>
+        <label> Username:- </label>
+        <input type="text" placeholder="Enetr Username..">
+    </div>    
+
+    <div>
+        <label> Password:- </label>
+        <input type="password" placeholder="Enter Password..">
+    </div>
+
+    <button type="submit">Login</button>
+    </form>
+</section>
+
+ <section class="blocks" id="user-responses">
+        <h2> User Responses </h2>
+        <div id="user-messages"> <!-- This will hold all the messages that we fetch from the database-->
+          
+          </div>
+        
+ </section>
+
+</main>
+<!-- <script src="portfolio.js"></script> -->
+</body>
+</html>

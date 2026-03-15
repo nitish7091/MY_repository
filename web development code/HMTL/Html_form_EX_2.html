@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <form >
+        <h2>Job Application</h2>
+        <label for="name">Name:</label>
+        <br/>
+        <input type="text" id="name" placeholder="Enter Name..">
+        <br/>
+        <br/>
+         <label for="Email">Email:</label>
+        <br/>
+        <input type="text" id="Email" placeholder="Enter Email..">
+        <br/>
+        <br/>
+         <label for="phone">phone:</label>
+        <br/>
+        <input type="tel" id="phone" placeholder="Enter Phone no..">
+        <br/>
+        <br/>
+        <label for="Resume">Resume:</label>
+        <br/>
+        <input type="file" id="Resume">
+        <br/>
+        <br/>
+        <label for="experience">Experience (year):</label>
+        <br/>
+        <input type="number" id="experience" min="0" max="50">
+        <br/>
+        <br/>
+    <fieldset>
+        <legend>Skills</legend>
+        <input type="checkbox" id="topic">
+        <label for="topic">HTML</label>
+        <br/>
+         <input type="checkbox" id="topic">
+          <label for="topic">CSS</label>
+        <br/>
+        <input type="checkbox" id="topic">
+          <label for="topic">JavaScript</label>
+          </fieldset>
+        <br/>
+        <br/>
+        <label for="highest education">Highest Education:</label>
+        <br/>
+         <select name="education" id="highest education">
+        <option value="Middle">Middle school</option>
+        <option value="high">High school</option>
+        <option value="graduation">Graduation</option>
+        <option value="pg">PG</option>
+        <option value="other">Other</option>
+       </select>
+        <br/>
+        <br/>
+        <fieldset>
+            <legend>Availability</legend>
+            <label for="time">Fulltime</label>
+            <input type="radio" id="time">
+            <br/>
+             <label for="time">Halftime</label>
+            <input type="radio" id="time">
+            <br/>
+        </fieldset>
+        <br/>
+        <br/>
+        <label for="comments">Additional Comments:</label>
+        <br/>
+        <textarea name="comment" id="comment" cols="60" rows="5" placeholder="Comment Here..."></textarea>
+        <button>Summit Application</button>
+
+    </form>
+</body>
+</html>

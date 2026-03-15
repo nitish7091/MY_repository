@@ -1,0 +1,104 @@
+/* Types of selectors in CSS*/
+/* 1. Using normal HTML Tags - No SPECIAL char needed!
+ 2. Using Class names - DOT (.) needed as a prefix Eg .education
+ 3. Using ID names HASH (#) needed as a prefix Eg #education
+*/
+
+header{
+  background: linear-gradient(120deg,#667eea 0%, #DB4495 50%, #FFFF00 100%);
+  text-align: center;
+  padding: 80px;
+  border-radius: 30px;
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+  max-width: 1200px; 
+  background: linear-gradient(120deg,#667eea 0%, #DB4495 50%, #FFFF00 100%);
+}
+
+header h2 {
+  color: #fff;
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #fff;
+  font-size: 1.2rem;
+}
+
+nav {
+  background-color: #697eea;
+  padding: 1rem;
+  border-radius: 30px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px;
+  font-weight: bold;
+ 
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+
+}
+
+nav ul li{
+  margin: 10px;
+}
+
+nav ul li a:hover {
+  color: #000000;
+  font-weight: bold;
+/*   background-color: #1B0C7A; */
+  border-bottom: solid 2px blue;
+}
+
+main{
+  max-width: 1200px;
+  margin: 30px;
+  padding: 0 20px;
+}
+
+.blocks{
+  background-color: #fff;
+  padding: 3rem 2rem;
+  margin-bottom: 30px;
+/*   border: 2px solid; */
+  border-radius: 30px;
+  box-shadow: 0 8px 32px rgba(31,38,135, 0.37);
+}
+
+.blocks h2 {
+  color: #3498db;
+  border-bottom: 3px solid #3498db;
+  font-size: 2rem;
+  padding-bottom: 0.8rem;
+  nargin-bottom: 1.5rem;
+}
+
+.block-item {
+  border-left: 4px solid #3498db;
+  border-radius: 20px;
+  margin: 10px;
+  padding: 0.4rem;
+  transition: 0.3s;
+}
+
+
+
+.block-item:hover {
+  transform: translateX(40px);
+  border-top: 4px solid #9498db;
+  box-shadow: 0 8px 32px rgba(31,38,135, 0.37);
+}
+
+body{
+    background: linear-gradient(135deg,#0b0d11,#0b0f12);
+    color:white;
+    overflow-x:hidden;
+}
